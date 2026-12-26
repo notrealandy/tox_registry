@@ -1,9 +1,10 @@
-{                                                                                                                                          
-      "name": "sappo",                                                                                                                         
-      "repo": "https://github.com/notrealandy/sappo",                                                                                          
-      "description": "Lightweight HTTP framework for Tox",                                                                                         
-      "latest": "0.1.0",                                                                                                                       
-      "versions": {                                                                                                                            
-        "0.1.0": "v0.1.0"                                                                                                                      
-      }                                                                                                                                        
-    }
+{
+      "name": "sappo",
+      "repo": "https://github.com/notrealandy/sappo",
+      "description": "Lightweight HTTP framework for Tox",
+      "latest": "0.2.0",
+      "versions": {
+            "0.1.0": "v0.1.0",
+            "0.2.0": "v0.2.0"
+      }
+}
