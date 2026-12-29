@@ -1,0 +1,9 @@
+{
+      "name": "drwtx",
+      "repo": "https://github.com/notrealandy/drwtx",
+      "description": "GPU-accelerated 2D/3D drawing library for Tox",
+      "latest": "0.1.0",
+      "versions": {
+            "0.1.0": "v0.1.0"
+      }
+}
