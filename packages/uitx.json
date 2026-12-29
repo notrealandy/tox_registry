@@ -1,0 +1,9 @@
+{
+      "name": "uitx",
+      "repo": "https://github.com/notrealandy/uitx",
+      "description": "Minimalist GPU-accelerated UI toolkit for Tox built on wintx and drwtx",
+      "latest": "0.1.0",
+      "versions": {
+            "0.1.0": "v0.1.0"
+      }
+}
