@@ -1,0 +1,9 @@
+{
+      "name": "wintx",
+      "repo": "https://github.com/notrealandy/wintx",
+      "description": "Lightweight native windowing library for Tox",
+      "latest": "0.1.0",
+      "versions": {
+            "0.1.0": "v0.1.0"
+      }
+}
